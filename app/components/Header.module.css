@@ -1,0 +1,46 @@
+.header {
+    min-height: 10vh;
+    background-color: black;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    text-decoration: none;
+}
+
+.logo p {
+    font-size: 3rem;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.logo:hover p {
+    opacity: 0.8;
+}
+
+.menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.menu a {
+    text-decoration: none;
+}
+
+.menu div {
+    cursor: pointer;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    transition: opacity 0.2s ease;
+}
+
+.menu a:hover div {
+    opacity: 0.8;
+}
